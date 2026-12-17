@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce jeu de données, merci de le citer avec les informations ci-dessous."
+type: dataset
+title: "Robots de piscine : chiffres clés"
+abstract: >-
+  Jeu de données CSV de 31 robots de piscine : note sur 10 calculée par une
+  formule publique, prix le plus bas relevé chez 3 marchands français le
+  17/12/2026 et caractéristiques annoncées par les fabricants (surface,
+  autonomie ou cycle, connectivité, ligne d'eau). Données compilées à partir
+  de sources publiées ; aucun produit n'est testé en main.
+authors:
+  - name: "Quel équipement piscine"
+    email: "contact@quel-equipement-piscine.fr"
+    website: "https://quel-equipement-piscine.fr"
+version: "v2026-12-17"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+url: "https://quel-equipement-piscine.fr/robots-piscine/chiffres-cles/"
+repository: "https://github.com/quel-equipement-piscine/robots-piscine-chiffres"
+keywords:
+  - robot de piscine
+  - prix
+  - autonomie
+  - comparatif
+  - France
+  - données ouvertes
