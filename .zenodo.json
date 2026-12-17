@@ -1,0 +1,38 @@
+{
+  "title": "Robots de piscine : chiffres clés (prix, autonomie, connectivité, notes), relevé du 17/12/2026",
+  "upload_type": "dataset",
+  "description": "<p>Jeu de données CSV de <strong>31 robots de piscine</strong> suivis par Quel équipement piscine : note sur 10 calculée par une formule publique, prix le plus bas relevé le 17/12/2026 chez 3 marchands français (MyPiscine, Piscine Center, Boulanger) et caractéristiques annoncées par les fabricants (surface de bassin, autonomie ou durée de cycle, connectivité, nettoyage de la ligne d'eau). Une ligne par robot.</p><p>Les données sont compilées de façon automatisée à partir de sources publiées. Aucun produit n'est testé en main. Les prix sont ceux des marchands suivis à la date du relevé, pas un prix de marché. Licence CC BY 4.0 limitée à ce seul fichier ; le reste du site et de sa base reste réservé.</p><p><em>English:</em> CSV dataset of 31 robotic pool cleaners tracked by a French comparison site: computed score out of 10, lowest price observed on 17 December 2026 at three French retailers, and manufacturer-announced specifications. Data are compiled from published sources; no product is tested hands-on. Prices are snapshots, not market prices. CC BY 4.0 applies to this file only.</p>",
+  "creators": [
+    {
+      "name": "Quel équipement piscine"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "version": "v2026-12-17",
+  "publication_date": "2026-12-17",
+  "keywords": [
+    "robot de piscine",
+    "pool cleaning robot",
+    "prix",
+    "price",
+    "autonomie",
+    "comparatif",
+    "France",
+    "open data",
+    "données ouvertes"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://quel-equipement-piscine.fr/robots-piscine/chiffres-cles/",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://quel-equipement-piscine.fr/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
