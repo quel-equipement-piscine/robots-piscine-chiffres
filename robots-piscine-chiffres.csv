@@ -1,0 +1,32 @@
+marque,modele,type,note_sur_10,prix_le_plus_bas_eur,marchand,date_releve,en_stock,surface_annoncee_m2,autonomie_ou_cycle_min,connecte,ligne_d_eau
+Aiper,Scuba S1,sans fil,7.9,521.00,MyPiscine,2026-12-17,oui,150,150,oui,oui
+Aiper,Scuba V3,sans fil,7.9,999.00,Piscine Center,2026-12-17,oui,150,180,oui,oui
+Zodiac,CNX 50 iQ,filaire,7.8,939.00,Piscine Center,2026-12-17,oui,72,150,oui,oui
+Zodiac,CNX 30 iQ,filaire,7.8,839.00,Piscine Center,2026-12-17,non,72,150,oui,oui
+Zodiac,Freedom Lite,sans fil,7.7,649.00,Piscine Center,2026-12-17,oui,112.5,180,non communiqué,oui
+Polaris,Alpha iQ W 655 by Zodiac,filaire,7.7,949.00,Piscine Center,2026-12-17,oui,72,,oui,oui
+Dolphin,E50i,filaire,7.4,1149.00,Piscine Center,2026-12-17,oui,112.5,,oui,oui
+Wybot,C2,sans fil,7.3,429.00,Piscine Center,2026-12-17,oui,200,180,oui,oui
+Wybot,S2 Vision,sans fil,7.3,999.00,Piscine Center,2026-12-17,oui,50,210,oui,oui
+Wybot,M1,sans fil,7.2,699.00,Piscine Center,2026-12-17,oui,130,300,oui,oui
+Dolphin,E40i,filaire,7.2,1099.00,Piscine Center,2026-12-17,non,72,120,oui,oui
+Dolphin,Liberty 300,sans fil,7.0,779.00,MyPiscine,2026-12-17,oui,50,150,non,oui
+Zodiac,CNX Li 52 iQ Freedom,sans fil,7.0,849.00,Piscine Center,2026-12-17,oui,50,,oui,oui
+Dolphin,Liberty 400,sans fil,7.0,899.00,Piscine Center,2026-12-17,oui,50,150,oui,oui
+Dolphin,E35,filaire,7.0,1139.99,Boulanger,2026-12-17,oui,72,120,non,oui
+Aiper,Seagull Pro,sans fil,6.9,549.00,MyPiscine,2026-12-17,non,150,150,non communiqué,oui
+Dolphin,Liberty 600,sans fil,6.9,1199.00,Piscine Center,2026-12-17,oui,112.5,270,oui,oui
+Zodiac,AquaSphere ASR 105,filaire,6.8,449.00,Piscine Center,2026-12-17,non,40.5,150,non communiqué,oui
+Zodiac,Freedom OF 42 iQ,sans fil,6.8,649.00,Piscine Center,2026-12-17,non,50,120,oui,oui
+iGarden,K60,sans fil,6.5,509.00,Piscine Center,2026-12-17,oui,72,360,oui,oui
+Dolphin,E20,filaire,6.3,749.00,Piscine Center,2026-12-17,non,50,120,non,non
+Zodiac,MX8,hydraulique,6.1,329.00,MyPiscine,2026-12-17,oui,72,,non,non
+Zodiac,T5 Duo,hydraulique,6.0,199.00,Piscine Center,2026-12-17,non,72,360,non,non
+Zodiac,MX9,hydraulique,6.0,379.00,Piscine Center,2026-12-17,oui,72,,non,non
+Zodiac,MX6,hydraulique,5.9,289.00,Piscine Center,2026-12-17,oui,50,,non,non
+Zodiac,Tornax OT2100,filaire,5.9,399.00,MyPiscine,2026-12-17,oui,32,120,non,non
+Wybot,A1,sans fil,5.8,189.00,Piscine Center,2026-12-17,oui,80,120,non communiqué,non
+Zodiac,Pixel OP 32,sans fil,5.8,449.00,Piscine Center,2026-12-17,non,32,120,non communiqué,non
+Dolphin,E10,filaire,5.6,699.00,Piscine Center,2026-12-17,non,32,90,non,non
+Dolphin,T15,filaire,5.4,499.00,Piscine Center,2026-12-17,oui,32,90,non,non
+Aiper,Scuba SE,sans fil,4.8,169.00,Piscine Center,2026-12-17,oui,80,90,non communiqué,non
