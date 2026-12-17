@@ -1,5 +1,7 @@
 # Robots de piscine : chiffres clés (CSV)
 
+DOI : [10.5281/zenodo.25323072](https://doi.org/10.5281/zenodo.25323072) (toutes versions) · version du 17/12/2026 : [10.5281/zenodo.25323073](https://doi.org/10.5281/zenodo.25323073)
+
 Jeu de données de **31 robots de piscine** suivis par [Quel équipement piscine](https://quel-equipement-piscine.fr) : note sur 10, prix le plus bas relevé chez les marchands suivis et caractéristiques annoncées par les fabricants (surface, autonomie ou cycle, connectivité, ligne d'eau). Une ligne par robot noté.
 
 - Fichier : [`robots-piscine-chiffres.csv`](robots-piscine-chiffres.csv) (CSV UTF-8 sans BOM, séparateur virgule, point décimal, en-tête sur la première ligne, 31 lignes de données)
